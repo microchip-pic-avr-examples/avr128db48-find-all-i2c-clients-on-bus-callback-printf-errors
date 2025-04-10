@@ -1,4 +1,4 @@
-<!-- Please do not change this logo with link -->
+<!-- MPAE-19433 Please do not change this logo with link -->
 
 <a target="_blank" href="https://www.microchip.com/" id="top-of-page">
    <picture>
@@ -8,7 +8,17 @@
    </picture>
 </a>
 
-# Update the title for avr128db48-find-all-i2c-clients-on-bus-callback-printf-errors here
+# AVR128DB48 I2C_Host Example Component for CNano Explorer: Find all I2C Clients on Bus (Callbacks, Printf-errors)
+The following is the output, when Printf is selected as the Visualization Output. 
+
+![alt text](images/Find_all_i2c_clients_callbacks_printf_avrDB.png)
+
+Full confgiguration. 
+![alt text](images/Find_all_i2c_clients_callbacks_printfErrors_avrDB_configuration.png)
+
+The same configuration, when Printf with error handling is selected, generates the following output: 
+
+![alt text](images/Find_all_i2c_clients_callbacks_printfErrors_avrDB.png)
 
 <!-- This is where the introduction to the example goes, including mentioning the peripherals used -->
 
