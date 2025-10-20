@@ -2,7 +2,7 @@
 
 manifest_file_version: 1.0.0
 project: avr128db48-find-all-i2c-clients-on-bus-callback-printf-errors
-creation_date: 2025-10-20T14:22:33.400+02:00[Europe/Berlin]
+creation_date: 2025-10-20T16:15:18.524+02:00[Europe/Berlin]
 operating_system: Windows 11
 mcc_mode: IDE
 mcc_mode_version: v6.25

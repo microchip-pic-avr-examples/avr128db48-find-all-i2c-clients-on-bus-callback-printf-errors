@@ -33,6 +33,7 @@ The following outlines the complete MCC Melody configuration, including all the 
 
 ![alt text](images\Find_all_i2c_clients_callbacks_printfErrors_avrDB_configuration.png)
 
+![alt text](images\Find_all_i2c_clients_callbacks_printfErrors_avrDB_configuration_pins.png)
 
 
 ## MCC Melody Example Components
