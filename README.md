@@ -31,9 +31,9 @@ The following image of the MPLAB Data Visualizer shows the application running o
 
 The following outlines the complete MCC Melody configuration, including all the selected tasks that have been implemented in this example, as seen in the MPLAB Code Configurator (MCC) Melody Builder.
 
-![alt text](images\Find_all_i2c_clients_callbacks_printfErrors_avrDB_configuration.png)
+![alt text](images/Find_all_i2c_clients_callbacks_printfErrors_avrDB_configuration.png)
 
-![alt text](images\Find_all_i2c_clients_callbacks_printfErrors_avrDB_configuration_pins.png)
+![alt text](images/Find_all_i2c_clients_callbacks_printfErrors_avrDB_configuration_pins.png)
 
 
 ## MCC Melody Example Components
